@@ -7,13 +7,13 @@
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net data:; script-src 'unsafe-inline'; img-src data: blob:; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <title>명세서 검진소 — 장기요양 청구서 무료 대조기</title>
-<meta name="description" content="요양원·방문요양 월 청구서 숫자만 넣으면 2026년 노인장기요양보험 공시 기준·25개 규칙으로 1분 안에 대조합니다. 사진 가리기·지난달 비교·기관 문의 문구 복사·인쇄까지, 무료 베타. 입력값은 서버로 전송되지 않고 기기 안에서만 계산됩니다.">
+<meta name="description" content="요양원·방문요양 월 청구서 숫자만 넣으면 2026년 노인장기요양보험 공시 기준·25개 규칙으로 1분 안에 무료 셀프 대조. 사진 가리기·지난달 비교·기관 문의 문구 복사·인쇄까지 무료. 정밀 검수 리포트·월간 감시는 정식 오픈 예정. 입력값은 서버로 전송되지 않고 기기 안에서만 계산됩니다.">
 <meta name="theme-color" content="#123C38">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="명세서 검진소">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="명세서 검진소 — 장기요양 청구서 무료 대조기">
-<meta property="og:description" content="요양원·방문요양 월 청구서, 숫자만 넣고 1분 대조. 무료 베타 · 서버 전송 없음 · 기기 안에서만 계산.">
+<meta property="og:description" content="요양원·방문요양 월 청구서, 숫자만 넣고 1분 무료 셀프 대조. 정밀 검수 리포트·월간 감시는 정식 오픈 예정 · 서버 전송 없음 · 기기 안에서만 계산.">
 <meta property="og:url" content="https://djbaek04252-star.github.io/statement-check/">
 <meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -437,6 +437,67 @@ table.dt th{background:#F4F1E9;position:sticky;top:0;font-size:11.5px;color:#4A5
 .pl-coming{display:flex;align-items:center;justify-content:center;min-height:52px;border:1.5px dashed #C9C1B0;border-radius:15px;color:var(--muted);font-size:15.5px;font-weight:800;background:#F6F3EC;margin-top:auto}
 .plan.is-soon{background:#FCFBF7}
 .plan.is-soon .pl-price{color:#3E4A47;font-size:24px}
+
+/* ---------- v2 monetize: bridge · plans · trust ---------- */
+.upsell{margin-top:24px;background:#fff;border:1.5px solid var(--primary-line);border-radius:22px;box-shadow:var(--shadow);padding:20px 18px;border-top:7px solid var(--primary)}
+.upsell-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--primary);background:var(--primary-soft);border:1px solid var(--primary-line);border-radius:999px;padding:3px 11px;line-height:1.5}
+.upsell h3{font-size:22px;font-weight:800;line-height:1.4;margin-top:10px}
+.upsell-lead{font-size:16px;color:var(--muted);margin-top:6px;line-height:1.65}
+.upsell-numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.upsell-num{background:#FAF7F0;border:1px solid #EBE4D5;border-radius:16px;padding:13px 14px}
+.upsell-num .un-val{font-size:24px;font-weight:800;line-height:1.25;letter-spacing:-.02em}
+.upsell-num .un-val.is-clay{color:var(--clay)}
+.upsell-num .un-label{font-size:13.5px;color:var(--muted);font-weight:700;margin-top:3px;line-height:1.45}
+.upsell-bridge{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px;align-items:stretch}
+.ub-col{border-radius:18px;padding:15px;border:1.5px solid var(--line);background:#fff;min-width:0}
+.ub-col.is-paid{border-color:var(--primary-line);background:#F3F9F8}
+.ub-col h4{font-size:17px;font-weight:800;display:flex;align-items:center;gap:7px;flex-wrap:wrap;line-height:1.4}
+.ub-tag{font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;background:var(--primary-soft);color:var(--primary);white-space:nowrap}
+.ub-col.is-free .ub-tag{background:#EEF0EF;color:#465250}
+.ub-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:7px;font-size:15px;line-height:1.55}
+.ub-list li{display:flex;gap:8px;align-items:flex-start}
+.ub-list li b{font-weight:800}
+.ub-ck{flex:none;color:#1B6B3A;font-weight:800}
+.ub-preview{margin-top:8px;background:#fff;border:1px dashed #9FC9C1;border-radius:12px;padding:10px 12px;font-size:14.5px;line-height:1.6;color:#2B3A38}
+.ub-preview:first-of-type{margin-top:10px}
+.ub-preview .pv-k{display:block;font-size:12.5px;font-weight:800;color:var(--primary);letter-spacing:.01em;margin-bottom:3px}
+.ub-lock-note{margin-top:10px;font-size:13.5px;color:var(--muted);line-height:1.55}
+.upsell-cta{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
+.upsell-cta .btn{flex:1 1 220px}
+.upsell-fine{font-size:13.5px;color:var(--muted);line-height:1.6;margin-top:10px}
+.plan-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.plan .pl-tag-row{display:flex;gap:6px;flex-wrap:wrap}
+.plan .pl-included{display:flex;flex-direction:column;gap:7px;margin:0;padding:0;list-style:none;font-size:15px;line-height:1.55;color:#37413E}
+.plan .pl-included li{display:flex;gap:7px;align-items:flex-start}
+.plan .pl-included .ck{flex:none;color:#1B6B3A;font-weight:800}
+.plan .pl-included .sub{display:block;font-size:13px;color:var(--muted);font-weight:600;line-height:1.5}
+.plan .pl-price-note{font-size:13.5px;font-weight:700;color:#5A4514;background:var(--warn-soft);border:1px solid var(--warn-line);border-radius:10px;padding:8px 10px;line-height:1.5}
+.plan.is-rec{border-color:var(--primary);box-shadow:0 10px 26px rgba(23,74,69,.16);background:#fff}
+.plan.is-soon{background:#FCFBF7}
+.plan.is-soon .pl-price{color:#3E4A47;font-size:24px}
+.trust-qa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.qa-item{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);padding:16px 15px;min-width:0}
+.qa-item h4{font-size:17px;font-weight:800;line-height:1.4}
+.qa-item h4::before{content:"Q";display:inline-flex;width:24px;height:24px;margin-right:7px;align-items:center;justify-content:center;border-radius:8px;background:var(--primary-soft);color:var(--primary);font-size:13px;font-weight:800;vertical-align:1px}
+.qa-item p{font-size:15px;line-height:1.65;color:#333D39;margin-top:9px}
+.qa-item p b{font-weight:800;color:#17211F}
+.notice-box{background:#FBF7EC;border:1px solid #EAD8A8;border-radius:16px;padding:14px 16px;font-size:14.5px;line-height:1.65;color:#5A4514}
+.notice-box b{font-weight:800}
+.modal-body .apply-order{background:var(--primary-soft);border:1px solid var(--primary-line);border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.6}
+.modal-body .apply-order b{font-weight:800}
+.modal-body textarea.apply-ta{width:100%;min-height:170px;font-size:16px;line-height:1.65;border:1.5px solid #C9C1B0;border-radius:13px;padding:11px 12px;background:#FAF8F3;resize:vertical}
+.modal-body .apply-note{background:#FDF6E3;border:1.5px solid #E6CF98;border-radius:12px;padding:10px 13px;font-size:14px;color:#5A4514;font-weight:700;line-height:1.55}
+@media (max-width:760px){
+  .upsell{padding:17px 14px}
+  .upsell h3{font-size:20px}
+  .upsell-bridge,.plan-grid-2,.trust-qa,.upsell-numbers{grid-template-columns:1fr}
+  .upsell-cta .btn{flex:1 1 100%}
+  .upsell-num{display:flex;align-items:baseline;gap:10px}
+  .upsell-num .un-val{font-size:22px;flex:none}
+  .upsell-num .un-label{margin-top:0}
+  .plan .pl-price{font-size:26px}
+  .modal-body textarea.apply-ta{min-height:210px}
+}
 
 /* ---------- responsive ---------- */
 @media (max-width:760px){
@@ -941,62 +1002,67 @@ table.dt th{background:#F4F1E9;position:sticky;top:0;font-size:11.5px;color:#4A5
   </section>
 
   <!-- ======================================================= -->
-  <!-- SCREEN 4 : 요금 안내 (무료 베타)                            -->
+  <!-- SCREEN 4 : 요금 안내 — 무료 셀프 대조 + 유료 정식 오픈 예정 2단 -->
   <!-- ======================================================= -->
   <section class="screen" id="screen-pricing" hidden aria-label="요금 안내">
     <div class="mode-banner" role="note">
-      <b>지금은 무료 베타 기간입니다.</b> 회원가입도 결제도 없이 아래 기능을 모두 그대로 쓸 수 있습니다. 입력한 숫자와 사진은 어디에도 전송·저장되지 않고 <b>이 기기 안에서만</b> 계산됩니다.
+      <b>지금은 무료 베타 기간입니다.</b> 셀프 대조(입력 → 확인 포인트 개수·예상 차이 금액·핵심 요약)는 계속 <b>0원</b>입니다. 아래 유료 요금제는 <b>정식 오픈 전이라 결제 기능이 열려 있지 않으며</b>, 지금은 어떤 금액도 청구되지 않고 카드 정보를 받지 않습니다.
     </div>
 
-    <div class="plans">
-      <article class="plan featured">
-        <span class="pl-tag">지금 이용 가능</span>
-        <h3>무료 베타</h3>
-        <div class="pl-price">0원 <small>· 기간 제한 없음</small></div>
-        <div class="pl-was">신청·가입 절차 없이 바로 사용</div>
-        <ul>
-          <li>25개 규칙 자동 대조 (2026년 고시 기준)</li>
-          <li>‘우선 확인’ 항목·기관 문의 질문 문구 복사</li>
-          <li>사진 가리기 · 지난달 비교 · 인쇄/PDF 저장</li>
-          <li>입력값 서버 전송 0건 · 기기 내 계산</li>
+    <article class="card plan-free-banner" aria-label="무료 셀프 대조">
+      <div class="card-head"><span class="step-dot">✓</span><h2>무료 셀프 대조 — 0원</h2><span class="sub">지금 바로 · 가입·결제 없음</span></div>
+      <p class="lead">청구서 숫자만 넣으면 2026년 공시 기준·25개 규칙으로 대조해 <b>확인 필요 ○건 · 예상 확인 가능 금액 · 핵심 항목</b>을 바로 보여 드려요. 사진 가리기·지난달 비교·질문 문구 복사·인쇄까지 지금 그대로 무료입니다.</p>
+      <div class="pl-cta-col" style="margin-top:12px;max-width:340px">
+        <button type="button" class="btn btn-primary" id="btnGoCheckFromPricing">무료로 검진 시작</button>
+      </div>
+    </article>
+
+    <div class="plan-grid-2" id="pricingPlans" aria-label="유료 요금제 비교">
+      <article class="plan is-rec" data-plan-card="precision">
+        <div class="pl-tag-row"><span class="pl-tag">추천 · 1회</span><span class="pl-tag soft">정식 오픈 예정</span></div>
+        <h3>1회 정밀 검수 리포트</h3>
+        <div class="pl-price">19,900원 <small>· 베타 예정가</small></div>
+        <div class="pl-was">정가 <s>39,000원</s> 예정 · 정식 오픈 전에는 결제하지 않습니다</div>
+        <ul class="pl-included">
+          <li><span class="ck">✓</span><span><b>25개 법령 대조표 PDF</b><span class="sub">25개 규칙 전체의 근거 법령·계산·확인 포인트를 한 장씩 정리</span></span></li>
+          <li><span class="ck">✓</span><span><b>요양원에 보낼 정중한 확인 질문지 완성본</b><span class="sub">감정 없이 산정 내역을 묻는 문장으로만 정리</span></span></li>
+          <li><span class="ck">✓</span><span><b>공단 확인요청서 초안</b><span class="sub">국민건강보험공단(1577-1000) 제출용 확인요청서 초안</span></span></li>
+          <li><span class="ck">✓</span><span><b>확인 포인트 0건 시 전액 환불</b><span class="sub">정식 오픈 후 결제 건에 적용 · 환불 기준 사전 안내</span></span></li>
         </ul>
+        <div class="pl-price-note">정식 오픈 전 · 결제 없음 — 아래 버튼을 누르면 방금 검진 결과로 <b>신청 요약 문구</b>를 만들어 드립니다.</div>
         <div class="pl-cta-col">
-          <button type="button" class="btn btn-primary" id="btnGoCheckFromPricing">무료로 검진 시작</button>
+          <button type="button" class="btn btn-primary" data-plan-apply="precision">정밀 검수 베타 신청하기</button>
         </div>
       </article>
 
-      <article class="plan is-soon">
-        <span class="pl-tag soft">출시 예정</span>
-        <h3>정밀 1회 점검</h3>
-        <div class="pl-price">19,900원 <small>· 1회 (예정)</small></div>
-        <div class="pl-was">자동 대조 결과를 사람이 한 번 더 확인</div>
-        <ul>
-          <li>자동 대조 결과를 사람이 한 번 더 검수</li>
-          <li>공단 확인요청서 초안·증거 체크리스트</li>
-          <li>기관에 보낼 질문·요청 서류 정리</li>
+      <article class="plan is-soon" data-plan-card="monthly">
+        <div class="pl-tag-row"><span class="pl-tag soft">매월</span><span class="pl-tag soft">정식 오픈 예정</span></div>
+        <h3>월간 청구서 감시</h3>
+        <div class="pl-price">9,900원 <small>/ 월 예정</small></div>
+        <div class="pl-was">매월 청구서를 대조·비교해 놓치지 않게</div>
+        <ul class="pl-included">
+          <li><span class="ck">✓</span><span><b>매월 25개 규칙 자동 점검</b><span class="sub">이번 달 청구서의 확인 포인트를 다시 정리</span></span></li>
+          <li><span class="ck">✓</span><span><b>지난달 비교</b><span class="sub">새로 붙은 항목·단가 인상 알림</span></span></li>
+          <li><span class="ck">✓</span><span><b>‘우선 확인’ 요약과 질문 문구</b><span class="sub">매달 문의 문구를 새로 만들어 드립니다</span></span></li>
+          <li><span class="ck">✓</span><span><b>언제든 해지</b><span class="sub">정식 오픈 후 월 단위로 시작·해지</span></span></li>
         </ul>
-        <div class="pl-coming">정식 출시 후 열립니다</div>
-      </article>
-
-      <article class="plan is-soon">
-        <span class="pl-tag soft">출시 예정</span>
-        <h3>월간 자동 감시</h3>
-        <div class="pl-price">9,900원 <small>/ 월 (예정)</small></div>
-        <div class="pl-was">매달 청구서를 자동으로 대조·비교</div>
-        <ul>
-          <li>매달 25개 규칙 자동 점검</li>
-          <li>지난달 비교 · 새 항목·단가 인상 알림</li>
-          <li>‘우선 확인’ 항목 요약과 질문 문구</li>
-        </ul>
-        <div class="pl-coming">정식 출시 후 열립니다</div>
+        <div class="pl-price-note">정식 오픈 전 · 결제 없음 — 아래 버튼을 누르면 출시 알림용 요약 문구를 만들어 드립니다.</div>
+        <div class="pl-cta-col">
+          <button type="button" class="btn btn-ghost" data-plan-apply="monthly">월간 감시 출시 알림 받기</button>
+        </div>
       </article>
     </div>
 
-    <div class="card">
-      <h3 style="font-size:19px;font-weight:800;margin-bottom:8px">유료 요금제는 아직 열려 있지 않습니다</h3>
-      <p class="lead">사업자등록과 결제 연동이 끝나면 이 화면과 유튜브 채널 <b>살림장부</b>에서 정식으로 안내해 드립니다. 그때까지 무료 베타의 모든 기능은 계속 무료로 쓰실 수 있고, 지금은 어떤 결제도 받지 않습니다.</p>
-      <p class="mini-note" style="margin-top:10px">무료 베타에는 회원가입이 없고, 이름·연락처 같은 개인정보를 받지 않습니다.</p>
-    </div>
+    <section class="card" aria-label="신청 전에 많이 묻는 3가지">
+      <div class="card-head"><span class="step-dot">?</span><h2>신청 전에 많이 묻는 3가지</h2></div>
+      <div class="trust-qa">
+        <div class="qa-item"><h4>요양원과 얼굴 붉히지 않을까요?</h4><p>정밀 검수 리포트의 문의 문구는 <b>“부당청구” 대신 “산정 내역을 확인 부탁드립니다”</b>라는 정중한 표현으로만 만듭니다. 그대로 카톡·문자로 보내실 수 있고, 함께 요청할 서류 목록도 정리해 드립니다.</p></div>
+        <div class="qa-item"><h4>개인정보가 걱정돼요</h4><p>입력값은 <b>이 기기 안에서만</b> 계산되고 서버로 보내지 않습니다. 이름·주민등록번호·인정번호·기관명을 적는 칸이 없고, 신청 요약에도 숫자와 항목명만 들어갑니다.</p></div>
+        <div class="qa-item"><h4>전문 법률·행정 대리인가요?</h4><p><b>아닙니다.</b> 공개된 법령·고시 기준과 입력한 숫자를 비교하는 참고용 체크리스트입니다. 부당청구를 단정하거나 환급을 보장하지 않으며, 최종 확인은 기관과 공단(1577-1000) 안내를 따릅니다.</p></div>
+      </div>
+    </section>
+
+    <div class="notice-box"><b>유료 요금제는 아직 열려 있지 않습니다.</b> 사업자등록과 결제 연동이 끝나면 이 화면과 유튜브 채널 <b>살림장부</b>에서 정식으로 안내해 드립니다. 그때까지 무료 셀프 대조는 계속 0원이고, 지금은 어떤 결제도 받지 않으며 카드 정보를 받는 칸도 없습니다. 이름·연락처 같은 개인정보도 받지 않습니다.</div>
   </section>
 
   <!-- ======================================================= -->
@@ -1032,7 +1098,11 @@ table.dt th{background:#F4F1E9;position:sticky;top:0;font-size:11.5px;color:#4A5
         </details>
         <details>
           <summary>요금은 얼마이고, 결제하면 바로 시작되나요?</summary>
-          <div class="faq-a"><p><b>지금은 무료 베타 기간으로, 이 페이지의 모든 기능을 0원에 그대로 쓰실 수 있습니다.</b> 회원가입도 결제도 필요 없습니다.</p><p>유료 요금제(정밀 1회 점검 19,900원·월간 자동 감시 9,900원/월, 모두 출시 예정)는 사업자등록과 결제 연동이 끝난 뒤에만 열립니다. 지금은 어떤 금액도 청구되지 않고 카드 정보를 받지도 않습니다.</p></div>
+          <div class="faq-a"><p><b>지금은 무료 베타 기간으로, 셀프 대조(입력 → 확인 필요 개수·예상 차이 금액·핵심 요약)를 0원에 그대로 쓰실 수 있습니다.</b> 회원가입도 결제도 필요 없습니다.</p><p>유료 요금제는 <b>1회 정밀 검수 리포트</b>(얼리버드 베타 예정가 19,900원 · 정가 39,000원 예정)와 <b>월간 청구서 감시</b>(9,900원/월 예정) 두 가지이며, 사업자등록과 결제 연동이 끝난 뒤에만 열립니다. 지금은 어떤 금액도 청구되지 않고 카드 정보를 받지도 않습니다. 신청 버튼을 누르면 방금 검진 결과로 신청 요약 문구를 만들어 복사해 둘 수 있습니다.</p></div>
+        </details>
+        <details>
+          <summary>정밀 검수 리포트에는 무엇이 들어가고, 환불은 어떻게 되나요?</summary>
+          <div class="faq-a"><p><b>1회 정밀 검수 리포트</b>에는 ① 25개 법령 대조표 PDF, ② 요양원에 보낼 정중한 확인 질문지 완성본, ③ 공단(1577-1000) 확인요청서 초안, ④ 확인 포인트 0건 시 전액 환불 기준이 들어갑니다. 환불 기준은 정식 오픈 후 결제 건에 적용되며, 지금은 결제 기능이 없어 환불 대상도 없습니다. 모든 결과는 참고용 체크리스트이며 부당청구를 단정하지 않습니다.</p></div>
         </details>
         <details>
           <summary>2027년 수가·한도로도 계산되나요?</summary>
@@ -2347,6 +2417,141 @@ function todayLabel() {
   return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
 }
 
+/* =====================================================================
+   무료 → 유료 전환 브리지 (v2 monetize · 100% 브라우저 내부)
+   ===================================================================== */
+const PAID_PLANS = {
+  precision: { code: 'precision_once', name: '1회 정밀 검수 리포트', price: '19,900원 (베타 예정가 · 정식 오픈 전 결제 없음)', headline: '정밀 검수 베타 신청 요약' },
+  monthly: { code: 'monthly_watch', name: '월간 청구서 감시', price: '9,900원/월 (예정 · 정식 오픈 전 결제 없음)', headline: '월간 청구서 감시 출시 알림 요약' }
+};
+
+function upsellSummary(inp, res) {
+  const flagged = sortFlagged(ORDER.filter(function (id) { return res[id].status === 'priority' || res[id].status === 'check'; }), res);
+  const priorityN = flagged.filter(function (id) { return res[id].status === 'priority'; }).length;
+  const overSum = flagged.reduce(function (a, id) { return a + Math.max(0, res[id].diff); }, 0);
+  return { flagged: flagged, priorityN: priorityN, checkN: flagged.length - priorityN, overSum: overSum };
+}
+
+function buildUpsellHtml(inp, res, flagged, priorityN, checkN, overSum, manual) {
+  const isHome = inp.mode === 'home';
+  const clean = flagged.length === 0;
+  const top = flagged.slice(0, 3);
+  const topList = top.length
+    ? '<ul class="ub-list">' + top.map(function (id, i) {
+        const r = res[id], M = RULES[id];
+        return '<li><span class="ub-ck">✓</span><span><b>' + (i + 1) + '. ' + id + ' ' + esc(M.item) + '</b>' + (r.diff > 0 ? ' · <span style="color:var(--clay);font-weight:800">+' + fmt(r.diff) + '원</span>' : '') + '</span></li>';
+      }).join('') + '</ul>'
+    : '<div class="ub-lock-note">자동 점검에서 확인 필요 항목이 나오지 않았어요.</div>';
+  const topId = top.length ? top[0] : null;
+  const topRule = topId ? RULES[topId] : null;
+  const rawQ = topId ? ((state.questions && state.questions[topId]) || topRule.question) : '';
+  const qShort = rawQ ? (rawQ.length > 92 ? rawQ.slice(0, 90) + '…' : rawQ) : '';
+  const basisShort = topRule ? (topRule.basis.length > 58 ? topRule.basis.slice(0, 56) + '…' : topRule.basis) : '고시 제44조·시행규칙 제14조 등';
+  const reqIds = top.length ? top.map(function (id) { return id; }).join(' · ') : '확인 필요 항목 없음';
+  const metaShort = monthLabel(inp.month) + ' · ' + (isHome ? '방문요양(재가)' : FACILITY_NAME[inp.facilityType] + '(시설)') + ' · ' + GRADE_NAME[inp.grade];
+  const headNum = flagged.length + '건';
+  const headAmt = won(overSum);
+  const headline = clean ? '확인 필요 0건 · 예상 확인 가능 금액 0원' : '확인 필요 ' + headNum + ' · 예상 확인 가능 금액 ' + headAmt;
+  const lead = clean
+    ? '자동 점검에서 확인 필요 항목이 나오지 않았어요. 이번 달은 추가 검수 없이 그대로 쓰셔도 됩니다. 다음 달부터는 월간 청구서 감시(정식 오픈 예정)로 놓치지 않고 확인해 보세요.'
+    : '위 금액은 방금 입력하신 숫자로 무료 계산한 <b>추정치</b>입니다. 정밀 검수 리포트는 이 결과를 사람이 한 번 더 검토해 요양원·공단에 바로 쓸 수 있는 문구와 서식으로 정리해 드립니다.';
+  const ctaPrimary = clean
+    ? '<button type="button" class="btn btn-primary" data-plan-apply="monthly">월간 감시 출시 알림 받기</button>'
+    : '<button type="button" class="btn btn-primary" data-plan-apply="precision">정밀 검수 베타 신청 — 19,900원 예정 (정가 39,000원)</button>';
+  const ctaPricing = '<button type="button" class="btn btn-ghost" data-action="goPricing">요금제 비교 보기</button>';
+  return ''
+    + '<section class="upsell no-print" id="upsellBridge" aria-label="정밀 검수 안내">'
+    + '<span class="upsell-eyebrow">무료 셀프 대조 완료 · ' + esc(metaShort) + '</span>'
+    + '<h3>' + esc(headline) + '</h3>'
+    + '<p class="upsell-lead">' + lead + '</p>'
+    + '<div class="upsell-numbers">'
+    + '<div class="upsell-num"><div class="un-val">' + headNum + '</div><div class="un-label">확인 필요 항목 (우선 확인 ' + priorityN + '건 · 확인 필요 ' + checkN + '건 · 직접 체크 ' + manual.length + '건)</div></div>'
+    + '<div class="upsell-num"><div class="un-val is-clay">' + headAmt + '</div><div class="un-label">예상 확인 가능 금액 합계 (추정)</div></div>'
+    + '</div>'
+    + '<div class="upsell-bridge">'
+    + '<div class="ub-col is-free"><h4>지금 무료로 받은 것 <span class="ub-tag">무료</span></h4>'
+    + '<ul class="ub-list">'
+    + '<li><span class="ub-ck">✓</span><span><b>핵심 요약</b> — 확인 필요 ' + flagged.length + '건 · 우선 확인 ' + priorityN + '건 · 직접 체크 ' + manual.length + '건</span></li>'
+    + '<li><span class="ub-ck">✓</span><span><b>상위 항목 안내</b> (금액 큰 순)</span></li>'
+    + '</ul>' + topList
+    + '<div class="ub-lock-note">질문 문구 복사 · 사진 가리기 · 지난달 비교 · 인쇄는 계속 무료입니다.</div></div>'
+    + '<div class="ub-col is-paid"><h4>정밀 검수 리포트에 포함되는 4가지 <span class="ub-tag">정식 오픈 예정</span></h4>'
+    + '<div class="ub-preview"><span class="pv-k">1 · 25개 법령 대조표 PDF</span>'
+    + (topRule ? '예: ' + topId + ' ' + esc(topRule.item) + ' → 확인 필요 · 근거: ' + esc(basisShort) : '25개 규칙 전체의 근거 법령·계산·확인 포인트를 표로 정리')
+    + '</div>'
+    + '<div class="ub-preview"><span class="pv-k">2 · 요양원에 보낼 정중한 확인 질문지</span>'
+    + (qShort ? '“' + esc(qShort) + '”' : '산정 내역을 확인 부탁드립니다 — 감정 없는 문장으로만 정리')
+    + '</div>'
+    + '<div class="ub-preview"><span class="pv-k">3 · 공단 확인요청서 초안 (1577-1000)</span>확인 요청 항목: ' + esc(reqIds) + ' · 함께 요청: 세부 산정 내역, 급여제공기록지</div>'
+    + '<div class="ub-preview"><span class="pv-k">4 · 환불 기준 + 월간 감시</span>확인 포인트 0건이면 전액 환불(정식 오픈 적용) · 월간 청구서 감시 9,900원/월 예정</div>'
+    + '</div>'
+    + '</div>'
+    + '<div class="upsell-cta">' + ctaPrimary + ctaPricing + '</div>'
+    + '<p class="upsell-fine">지금은 결제 기능이 열려 있지 않습니다. 신청 버튼을 누르면 방금 검진 결과로 <b>신청 요약 문구</b>를 만들어 복사해 둘 수 있고, 정식 결제가 열리면 카톡·문자로 그대로 보내 주시면 됩니다. 모든 동작은 이 브라우저 안에서만 이뤄지며 서버로 전송되지 않습니다.</p>'
+    + '</section>';
+}
+
+function buildApplyMessage(planKey) {
+  const p = PAID_PLANS[planKey] || PAID_PLANS.precision;
+  const lines = [];
+  lines.push('[' + p.headline + ']');
+  lines.push('상품: ' + p.name + ' (' + p.price + ')');
+  if (state.last && state.last.inp && state.last.res) {
+    const inp = state.last.inp, res = state.last.res;
+    const s = upsellSummary(inp, res);
+    const ratePct = Math.round(RATES[inp.mode][inp.copayType] * 100);
+    lines.push('검진 조건: ' + monthLabel(inp.month) + ' · ' + (inp.mode === 'home' ? '방문요양(재가)' : FACILITY_NAME[inp.facilityType] + '(시설)') + ' · ' + GRADE_NAME[inp.grade] + ' · ' + RATE_NAME[inp.copayType] + ' ' + ratePct + '%');
+    lines.push('무료 셀프 대조 결과: 확인 필요 ' + s.flagged.length + '건(우선 확인 ' + s.priorityN + '건) · 예상 확인 가능 금액 ' + fmt(s.overSum) + '원 (추정)');
+    if (s.flagged.length) {
+      lines.push('주요 항목:');
+      s.flagged.slice(0, 5).forEach(function (id, i) {
+        const r = res[id];
+        lines.push(' ' + (i + 1) + '. ' + id + ' ' + RULES[id].item + (r.diff > 0 ? ' (+' + fmt(r.diff) + '원)' : ''));
+      });
+    } else {
+      lines.push('주요 항목: 자동 점검에서 확인 필요 항목 없음');
+    }
+  } else {
+    lines.push('검진 결과: 아직 청구서 검진 전입니다. 무료 셀프 대조를 먼저 해 보시면 더 정확한 요약이 만들어집니다.');
+  }
+  lines.push('');
+  lines.push('※ 이름·연락처·기관명은 적지 않았습니다. 정식 결제가 열리면 이 요약을 카톡·문자로 그대로 보내 주세요.');
+  return lines.join('\n');
+}
+
+function openApplyModal(planKey) {
+  const key = PAID_PLANS[planKey] ? planKey : 'precision';
+  const plan = PAID_PLANS[key];
+  const msg = buildApplyMessage(key);
+  state.applyDraft = msg;
+  const hasResult = !!(state.last && state.last.inp && state.last.res);
+  const html = ''
+    + '<div class="apply-order"><b>' + esc(plan.name) + '</b><br>' + esc(plan.price) + '<br><b>정식 결제 기능은 아직 열려 있지 않습니다.</b> 지금은 어떤 금액도 청구되지 않고, 카드 정보를 받지도 않습니다.</div>'
+    + '<div style="font-size:15px;line-height:1.6;color:#37413E">' + (hasResult
+        ? '아래 <b>신청 요약</b>은 방금 무료 검진 결과(숫자·항목명만)로 자동으로 만들었어요. 복사해 두셨다가 정식 오픈 안내를 받으신 뒤 카톡·문자로 그대로 보내 주세요.'
+        : '아직 청구서 검진을 하지 않으셨어요. <b>청구서 검진</b>에서 무료로 대조해 보시면 이번 청구서 기준의 신청 요약이 자동으로 만들어집니다. 지금은 출시 알림용 요약만 준비해 둘 수 있어요.') + '</div>'
+    + '<textarea class="apply-ta" id="applyText" readonly aria-label="신청 요약 문구">' + esc(msg) + '</textarea>'
+    + '<div class="apply-note">🔒 이 요약은 이 브라우저 안에서만 만들어졌고 어디로도 전송되지 않았습니다. 이름·연락처·기관명은 들어 있지 않습니다.</div>'
+    + '<div class="apply-note">정식 결제는 사업자등록·결제 연동이 끝난 뒤 이 페이지와 유튜브 채널 <b>살림장부</b>에서 안내해 드립니다. 그때까지는 결제도, 카드 정보 입력도 없습니다.</div>'
+    + '<div class="m-actions">'
+    + '<button type="button" class="btn btn-primary" data-copy-apply>요약 문구 복사하기</button>'
+    + (hasResult ? '' : '<button type="button" class="btn btn-ghost" data-action="goCheck" data-close>무료 검진 먼저 하기</button>')
+    + '<button type="button" class="btn btn-ghost" data-close>닫기</button>'
+    + '</div>';
+  openModal(plan.name + ' — 신청 요약', html, function (root) {
+    bindClose(root);
+    const btn = root.querySelector('[data-copy-apply]');
+    if (btn) btn.addEventListener('click', function () {
+      const ta = root.querySelector('#applyText');
+      const text = (ta && ta.value) || state.applyDraft || '';
+      copyText(text).then(function (ok) {
+        if (ok) { flashCopied(btn); toast('신청 요약이 복사됐습니다 — 정식 오픈 후 카톡·문자로 보내 주세요'); }
+        else { toast('복사가 안 되면 요약 칸을 길게 눌러 직접 복사해 주세요'); }
+      });
+    });
+  });
+}
+
 function renderReport() {
   const inp = state.last.inp, res = state.last.res;
   const isHome = inp.mode === 'home';
@@ -2402,6 +2607,7 @@ function renderReport() {
     + '</div>'
     + '<p class="legend">배지 안내: ' + pill('ok') + ' 기준과 맞음 · ' + pill('check') + ' 기준과 달라 확인 필요 · ' + pill('priority') + ' 추정 차이 5만 원 이상 · ' + pill('manual') + ' 서류·동의서로 직접 확인 · ' + pill('na') + ' 이 청구서 유형에 해당 없음<br>예상 차이 금액은 입력하신 숫자와 공개 고시 기준으로 계산한 <b>추정치</b>입니다. 실제 환급·정정 여부는 기관과 공단 확인으로 결정됩니다.</p>'
     + '</div>'
+    + buildUpsellHtml(inp, res, flagged, priorityN, checkN, overSum, manual)
     + '<section class="report-section" id="flaggedSection"><h3>확인이 필요한 항목 <span class="count">' + flagged.length + '</span></h3>'
     + (flagged.length
       ? '<p class="section-note">큰 금액 차이(‘우선 확인’)부터 순서대로 정리했습니다. 각 항목의 <b>질문 문구를 복사</b>해 그대로 보내 보세요.</p>' + flagged.map(function (id) { return flaggedCard(id, res); }).join('')
@@ -3149,6 +3355,8 @@ function bind() {
       });
       return;
     }
+    const applyBtn = e.target.closest ? e.target.closest('[data-plan-apply]') : null;
+    if (applyBtn) { openApplyModal(applyBtn.getAttribute('data-plan-apply')); return; }
     const act = e.target.closest ? e.target.closest('[data-action]') : null;
     if (act) {
       const a = act.getAttribute('data-action');
@@ -3165,6 +3373,11 @@ function bind() {
         resetInputs(false);
         goStep(1, { noScroll: true });
         window.scrollTo(0, 0);
+      } else if (a === 'goPricing') {
+        showScreen('pricing');
+      } else if (a === 'goCheck') {
+        closeModal();
+        showScreen('check');
       }
       return;
     }
@@ -3208,7 +3421,8 @@ window.__mvp = {
   saveSnapshot: saveSnapshot, compareRows: compareRows, snapMetrics: snapMetrics,
   mask: { state: mask, load: maskLoadImage, makeSample: makeSampleBillCanvas, exportCanvas: maskExportCanvas, save: maskSavePng },
   goStep: goStep, showScreen: showScreen, setMode: setMode, applySample: applySample,
-  renderCompareList: renderCompareList, renderCompare: renderCompare
+  renderCompareList: renderCompareList, renderCompare: renderCompare,
+  PAID_PLANS: PAID_PLANS, upsellSummary: upsellSummary, buildUpsellHtml: buildUpsellHtml, buildApplyMessage: buildApplyMessage, openApplyModal: openApplyModal
 };
 
 if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
